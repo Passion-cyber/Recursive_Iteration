@@ -6,6 +6,7 @@ import userImage5 from "../assets/igodowebsiteII.webp";
 import userImage6 from "../assets/mekaria_portal.webp";
 import userImage7 from "../assets/jelapetrafarmsltd.webp";
 import userImage8 from "../assets/nailsbydera.webp";
+import userImage9 from "../assets/sendhiiv_email_infrastructure.png";
 
 export const SKILLS = [
   {
@@ -49,6 +50,17 @@ export const SKILLS = [
 export const PROJECTS = [
   {
     id: "01",
+    projectImage: userImage9,
+    name: "Sendhiiv",
+    desc: "A full-stack email infrastructure platform built for both developers and marketers. Developers send transactional emails through a clean API, while marketers design and launch promotional campaigns and newsletters from a visual campaign builder, all from one account with a shared contact list and unified delivery analytics.",
+    tags: ["React", "Node.js", "Express", "REST API", "Email Infrastructure"],
+    preview: "#141214",
+    accentCol: "rgba(249,115,22,0.12)",
+    github: "#",
+    live: "#",
+  },
+  {
+    id: "02",
     projectImage: userImage7,
     name: "Jelapetra Farms",
     desc: "A full-stack e-commerce platform for Jelapetra Farms, Nigeria's first at-scale plantain biscuit brand. Customers can browse and shop gluten-friendly, diabetic-friendly snacks and plantain flour, create accounts, and place orders, while the business manages its product catalogue, services, and impact stories from one centralized platform.",
@@ -57,17 +69,6 @@ export const PROJECTS = [
     accentCol: "rgba(16,185,129,0.12)",
     github: "#",
     live: "https://www.jelapetrafarmsltd.com/",
-  },
-  {
-    id: "02",
-    projectImage: userImage8,
-    name: "Nails by Dera",
-    desc: "A full-stack booking platform for a luxury nail studio in Makurdi. Clients can explore an interactive 3D shade picker, browse services and the gallery, and book an appointment in under a minute, with user accounts and a backend that manages bookings, services, and availability for the studio.",
-    tags: ["React", "Three.js", "Node.js", "Express", "MongoDB"],
-    preview: "#140a14",
-    accentCol: "rgba(236,72,153,0.12)",
-    github: "#",
-    live: "https://nailsbydera.vercel.app/",
   },
   {
     id: "03",
@@ -94,8 +95,19 @@ export const PROJECTS = [
     live: "https://mekaria.edu.ng/",
     // stats: { stars: "3.2k", forks: "445" },
   },
-  {
+    {
     id: "05",
+    projectImage: userImage8,
+    name: "Nails by Dera",
+    desc: "A full-stack booking platform for a luxury nail studio in Makurdi. Clients can explore an interactive 3D shade picker, browse services and the gallery, and book an appointment in under a minute, with user accounts and a backend that manages bookings, services, and availability for the studio.",
+    tags: ["React", "Three.js", "Node.js", "Express", "MongoDB"],
+    preview: "#140a14",
+    accentCol: "rgba(236,72,153,0.12)",
+    github: "#",
+    live: "https://nailsbydera.vercel.app/",
+  },
+  {
+    id: "06",
     projectImage: userImage2,
     name: "The PrepTime",
     desc: "An Al-powered educational application designed to assist students in their exam preparation and effective study. The application provides personalized learning experiences by tailoring Al algorithms to individual curriculums based on age and academic level. Integrated features for adaptive study materials, interactive practice, and performance tracking to enhance learning outcomes.",
@@ -107,7 +119,7 @@ export const PROJECTS = [
     // stats: { stars: "5.1k", forks: "870" },
   },
   {
-    id: "06",
+    id: "07",
     projectImage: userImage5,
     name: "Igodo Cars",
     desc: "A modern car care platform that provides customers with access to premium automotive cleaning and maintenance services, including basic car wash, full detailing, deep interior cleaning, and leather treatment. The application is designed to deliver a seamless and intuitive booking experience, allowing users to explore service packages, schedule appointments, and maintain their vehicles in one centralized platform",
@@ -120,7 +132,7 @@ export const PROJECTS = [
   },
 
   {
-    id: "07",
+    id: "08",
     projectImage: userImage3,
     name: "Absu Journal",
     desc: "A digital library platform that provides users with access to a curated collection of books, journals, newspapers, and magazines. The application is designed to offer a simple and intuitive browsing experience, allowing users to explore different categories of reading materials in one centralized place",
@@ -132,7 +144,7 @@ export const PROJECTS = [
     // stats: { stars: "1.8k", forks: "224" },
   },
   {
-    id: "08",
+    id: "09",
     name: "Kalmy Health",
     projectImage: userImage4,
     desc: "A mental healthcare web application that connects users with experts for emotional and psychological support. Users can schedule sessions and discuss their mental well-being in a safe and supportive environment. The platform is designed to make access to mental health care more accessible, private, and convenient through a simple and user-friendly interface.",
@@ -146,6 +158,19 @@ export const PROJECTS = [
 ];
 
 export const EXPERIENCE = [
+  {
+    company: "SendHiiv",
+    role: "Lead Frontend Engineer · Full-time",
+    date: "Oct 2026 — Present",
+    desc: "Lead frontend engineering for SendHiiv, a full-stack email infrastructure platform serving both developers and marketers. Pilot the product's frontend architecture and roadmap, from the visual campaign builder used to design and launch promotional emails and newsletters, to the developer-facing dashboard and docs for sending transactional email via API. Own UI standards, component architecture, and delivery across the application, ensuring a fast, consistent experience for every user from a single account and shared contact list.",
+    tags: [
+      "React",
+      "Technical Leadership",
+      "Frontend Architecture",
+      "Email Infrastructure",
+      "Design Systems",
+    ],
+  },
   {
     company: "Lloydant Business Services",
     role: "Senior Frontend Engineer · Full-time",
