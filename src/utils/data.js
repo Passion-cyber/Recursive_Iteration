@@ -57,7 +57,7 @@ export const PROJECTS = [
     preview: "#141214",
     accentCol: "rgba(249,115,22,0.12)",
     github: "#",
-    live: "#",
+    live: "https://sendhiiv.com/",
   },
   {
     id: "02",
