@@ -5,6 +5,8 @@ import {
   Skills,
   Projects,
   Experience,
+  Volunteering,
+  Gallery,
   Contact,
 } from "../components";
 import { useEffect } from "react";
@@ -28,6 +30,8 @@ const Landingpage = () => {
       <About />
       <Projects />
       <Experience />
+      <Volunteering />
+      <Gallery />
       <Skills />
       <Contact />
       {/* <Intro /> */}

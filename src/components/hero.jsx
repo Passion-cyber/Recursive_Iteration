@@ -2,7 +2,7 @@ import { useState, useEffect, useMemo } from "react";
 // import { Link } from "react-router-dom";
 import {
   ArrowUpRight,
-  Download,
+  FileText,
   // GitHub,
   // Linkedin,
   // Twitter,
@@ -12,7 +12,6 @@ import {
 // import user_image from "../assets/ibelachi_chinedu_Image.jpg";
 // import user_image from "../assets/_4JJESMqYUfu-Yk9-nUdCTQ_2DQ9igatTaOWAaY_OHoTtw_cover.png";
 import user_image from "../assets/b84b01fd-0b28-4726-92b2-0460e749d673.jpeg";
-import cvFile from "../assets/Ibelachi_Chinedu_Frontend_Engineer_Resume.pdf";
 const Hero = () => {
   const [titleIdx, setTitleIdx] = useState(0);
   const titles = useMemo(
@@ -154,10 +153,11 @@ const Hero = () => {
               </a>
               <a
                 className="btn btn-outline btn-lg"
-                href={cvFile}
-                download="Ibelach_chinedu_frontend_engineer_resume.pdf"
+                href="/resume"
+                target="_blank"
+                rel="noopener noreferrer"
               >
-                <Download size={15} /> Download CV
+                <FileText size={15} /> View CV
               </a>
             </div>
             {/* Socials */}

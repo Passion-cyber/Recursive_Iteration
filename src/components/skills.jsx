@@ -1,4 +1,5 @@
 import { SKILLS } from "../utils/data";
+import { HAS_GALLERY } from "../utils/gallery";
 import { useState, useEffect, useRef} from "react"
 
 const Skills = () => {
@@ -16,7 +17,7 @@ const Skills = () => {
       <div className="sec-wrap">
         <div style={{ display:"flex", alignItems:"flex-end", justifyContent:"space-between", marginBottom:60, flexWrap:"wrap", gap:20 }}>
           <div className="rv">
-            <span className="sec-num">04 / SKILLS</span>
+            <span className="sec-num">{HAS_GALLERY ? "06" : "05"} / SKILLS</span>
             <h2 className="sec-title">Tech<br/><em style={{ color:"var(--s)" }}>Arsenal</em></h2>
           </div>
           <p className="rv td2" style={{ fontSize:14.5, color:"var(--mw)", maxWidth:360, lineHeight:1.75, textAlign:"right" }}>
