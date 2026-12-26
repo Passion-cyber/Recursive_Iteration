@@ -1,3 +1,4 @@
+import { HAS_GALLERY } from "../utils/gallery";
 import * as Yup from "yup";
 import { useState } from "react";
 import InputField from "./input";
@@ -78,7 +79,7 @@ const Contact = () => {
     <section id="contact" style={{ padding: "100px 0" }}>
       <div className="sec-wrap">
         <div className="rv" style={{ marginBottom: 48 }}>
-          <span className="sec-num">05 / CONTACT</span>
+          <span className="sec-num">{HAS_GALLERY ? "07" : "06"} / CONTACT</span>
           <h2 className="sec-title">
             Let's build
             <br />

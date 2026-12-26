@@ -9,6 +9,8 @@ import InputField from "./input";
 import Projects from "./projects";
 import ProjectCard from "./projectCard";
 import Experience from "./experience";
+import Volunteering from "./volunteering";
+import Gallery from "./gallery";
 import LoadingSpinner from "./loadingSpinner";
 
 export {
@@ -23,5 +25,7 @@ export {
   Footer,
   InputField,
   Experience,
+  Volunteering,
+  Gallery,
   LoadingSpinner,
 };

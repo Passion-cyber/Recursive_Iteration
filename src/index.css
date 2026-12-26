@@ -386,7 +386,17 @@ body {
 .nav-a:hover::after {
   transform: scaleX(1);
 }
+/* Switch to the menu button before the links run out of room */
+@media (max-width: 1080px) {
+  .only-desk {
+    display: none !important;
+  }
+  .only-mob {
+    display: flex !important;
+  }
+}
 .nav-btn {
+  white-space: nowrap;
   font-family: var(--ff-m);
   font-size: 12px;
   font-weight: 700;
@@ -460,6 +470,184 @@ body {
   border-color: var(--s);
   transform: translateY(-2px);
   box-shadow: 0 0 20px rgba(13, 138, 255, 0.15);
+}
+
+/* ── Gallery ── */
+.gal-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+.gal-filter {
+  font-family: var(--ff-m);
+  font-size: 12px;
+  letter-spacing: 0.05em;
+  padding: 9px 18px;
+  color: var(--mw);
+  background: transparent;
+  border: 1px solid rgba(64, 81, 107, 0.5);
+  border-radius: 100px;
+  cursor: pointer;
+  transition: all 0.25s;
+}
+.gal-filter:hover {
+  color: var(--dw);
+  border-color: rgba(13, 138, 255, 0.5);
+}
+.gal-filter[aria-pressed="true"] {
+  color: var(--s);
+  background: var(--sd);
+  border-color: var(--s);
+}
+.gal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+.gal-item {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--md);
+  border: 1px solid rgba(13, 138, 255, 0.1);
+  border-radius: 8px;
+  cursor: zoom-in;
+  transition: border-color 0.3s;
+}
+.gal-item:hover {
+  border-color: rgba(13, 138, 255, 0.5);
+}
+.gal-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 15%; /* keep heads in frame on portrait photos */
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.gal-item:hover img {
+  transform: scale(1.05);
+}
+.gal-filter:focus-visible,
+.gal-item:focus-visible,
+.gal-btn:focus-visible {
+  outline: 2px solid var(--s);
+  outline-offset: 2px;
+}
+.gal-cap {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 44px 16px 14px;
+  font-size: 13.5px;
+  line-height: 1.5;
+  text-align: left;
+  color: var(--dw);
+  background: linear-gradient(transparent, rgba(10, 12, 23, 0.88) 45%, rgba(10, 12, 23, 0.96));
+}
+.gal-cat {
+  display: block;
+  margin-bottom: 4px;
+  font-family: var(--ff-m);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  color: var(--s);
+}
+html:has(.gal-dialog[open]) {
+  overflow: hidden;
+}
+.gal-dialog {
+  width: 100vw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  border: none;
+  color: var(--dw);
+  background: rgba(10, 12, 23, 0.96);
+}
+.gal-dialog[open] {
+  display: grid;
+  place-items: center;
+}
+.gal-figure {
+  max-width: min(1100px, 100vw - 160px);
+  text-align: center;
+  font-size: 14px;
+}
+.gal-figure img {
+  max-width: 100%;
+  max-height: calc(100dvh - 170px);
+  margin: 0 auto 16px;
+  border-radius: 8px;
+}
+.gal-btn {
+  position: fixed;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  color: var(--dw);
+  background: rgba(10, 22, 40, 0.85);
+  border: 1px solid rgba(13, 138, 255, 0.3);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.25s;
+}
+.gal-btn:hover {
+  color: var(--s);
+  border-color: var(--s);
+}
+.gal-close {
+  top: 20px;
+  right: 20px;
+}
+.gal-prev {
+  left: 20px;
+  top: calc(50% - 22px);
+}
+.gal-next {
+  right: 20px;
+  top: calc(50% - 22px);
+}
+@media (max-width: 600px) {
+  .gal-grid {
+    grid-template-columns: 1fr;
+  }
+  .gal-figure {
+    max-width: calc(100vw - 32px);
+  }
+  .gal-prev,
+  .gal-next {
+    top: auto;
+    bottom: 20px;
+  }
+}
+
+/* ── CV viewer ── */
+.cv-sheet {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--md);
+  box-shadow: 0 0 0 1px rgba(13, 138, 255, 0.15), 0 24px 60px var(--sh);
+}
+.cv-paper {
+  aspect-ratio: 612 / 792;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+.cv-paper.is-ready {
+  opacity: 1;
+}
+.cv-status {
+  position: absolute;
+  inset: 0 0 auto;
+  font-family: var(--ff-m);
+  font-size: 12px;
+  color: var(--mw);
+  text-align: center;
+  padding: 140px 24px;
 }
 
 /* ── Section chrome ── */

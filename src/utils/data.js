@@ -1,4 +1,4 @@
-import userImage2 from "../assets/thepreptime.webp";
+// import userImage2 from "../assets/thepreptime.webp";
 import userImage1 from "../assets/enugustatetechhubimageII.webp";
 import userImage3 from "../assets/abiastateuniversityjournal.webp";
 import userImage4 from "../assets/kalmlyhealth.webp";
@@ -106,20 +106,21 @@ export const PROJECTS = [
     github: "#",
     live: "https://nailsbydera.vercel.app/",
   },
+  // Hidden while the site is down. To restore: uncomment this and userImage2 above, then renumber the ids.
+  // {
+  //   id: "06",
+  //   projectImage: userImage2,
+  //   name: "The PrepTime",
+  //   desc: "An Al-powered educational application designed to assist students in their exam preparation and effective study. The application provides personalized learning experiences by tailoring Al algorithms to individual curriculums based on age and academic level. Integrated features for adaptive study materials, interactive practice, and performance tracking to enhance learning outcomes.",
+  //   tags: ["React", "Storybook", "Radix UI", "TypeScript", "WCAG 2.2"],
+  //   preview: "#0c1a2e",
+  //   accentCol: "rgba(13,138,255,0.12)",
+  //   github: "https://staging.thepreptime.com/",
+  //   live: "https://staging.thepreptime.com/",
+  //   // stats: { stars: "5.1k", forks: "870" },
+  // },
   {
     id: "06",
-    projectImage: userImage2,
-    name: "The PrepTime",
-    desc: "An Al-powered educational application designed to assist students in their exam preparation and effective study. The application provides personalized learning experiences by tailoring Al algorithms to individual curriculums based on age and academic level. Integrated features for adaptive study materials, interactive practice, and performance tracking to enhance learning outcomes.",
-    tags: ["React", "Storybook", "Radix UI", "TypeScript", "WCAG 2.2"],
-    preview: "#0c1a2e",
-    accentCol: "rgba(13,138,255,0.12)",
-    github: "https://staging.thepreptime.com/",
-    live: "https://staging.thepreptime.com/",
-    // stats: { stars: "5.1k", forks: "870" },
-  },
-  {
-    id: "07",
     projectImage: userImage5,
     name: "Igodo Cars",
     desc: "A modern car care platform that provides customers with access to premium automotive cleaning and maintenance services, including basic car wash, full detailing, deep interior cleaning, and leather treatment. The application is designed to deliver a seamless and intuitive booking experience, allowing users to explore service packages, schedule appointments, and maintain their vehicles in one centralized platform",
@@ -132,7 +133,7 @@ export const PROJECTS = [
   },
 
   {
-    id: "08",
+    id: "07",
     projectImage: userImage3,
     name: "Absu Journal",
     desc: "A digital library platform that provides users with access to a curated collection of books, journals, newspapers, and magazines. The application is designed to offer a simple and intuitive browsing experience, allowing users to explore different categories of reading materials in one centralized place",
@@ -144,7 +145,7 @@ export const PROJECTS = [
     // stats: { stars: "1.8k", forks: "224" },
   },
   {
-    id: "09",
+    id: "08",
     name: "Kalmy Health",
     projectImage: userImage4,
     desc: "A mental healthcare web application that connects users with experts for emotional and psychological support. Users can schedule sessions and discuss their mental well-being in a safe and supportive environment. The platform is designed to make access to mental health care more accessible, private, and convenient through a simple and user-friendly interface.",
@@ -160,7 +161,7 @@ export const PROJECTS = [
 export const EXPERIENCE = [
   {
     company: "SendHiiv",
-    role: "Lead Frontend Engineer · Full-time",
+    role: "Senior Frontend Engineer · Full-time",
     date: "Oct 2026 — Present",
     desc: "Lead frontend engineering for SendHiiv, a full-stack email infrastructure platform serving both developers and marketers. Pilot the product's frontend architecture and roadmap, from the visual campaign builder used to design and launch promotional emails and newsletters, to the developer-facing dashboard and docs for sending transactional email via API. Own UI standards, component architecture, and delivery across the application, ensuring a fast, consistent experience for every user from a single account and shared contact list.",
     tags: [
@@ -173,9 +174,9 @@ export const EXPERIENCE = [
   },
   {
     company: "Lloydant Business Services",
-    role: "Senior Frontend Engineer · Full-time",
-    date: "Apr 2025 — Present",
-    desc: "Architect and deliver end-to-end React and TypeScript features for a data-heavy fintech dashboard serving 8,000+ monthly active business users with sub-2s page load across all major breakpoints. Established a design system of 40+ reusable components with full Storybook documentation, cutting UI implementation time by 30% and eliminating 12 recurring design-inconsistency bugs. Introduced GitHub Actions CI/CD pipelines for automated linting, testing, and Vercel deployment, reducing manual release time from 3 hours to under 15 minutes per sprint.",
+    role: "Frontend Developer · Full-time",
+    date: "Mar 2024 — Apr 2026",
+    desc: "Architected and delivered end-to-end React and TypeScript features for a data-heavy fintech dashboard serving 8,000+ monthly active business users with sub-2s page load across all major breakpoints. Established a design system of 40+ reusable components with full Storybook documentation, cutting UI implementation time by 30% and eliminating 12 recurring design-inconsistency bugs. Introduced GitHub Actions CI/CD pipelines for automated linting, testing, and Vercel deployment, reducing manual release time from 3 hours to under 15 minutes per sprint.",
     tags: [
       "React",
       "Agile Methodologies",
@@ -187,7 +188,7 @@ export const EXPERIENCE = [
   {
     company: "Aono Labs",
     role: "Frontend Developer · Full-time",
-    date: "Jul 2023 — March 2025",
+    date: "Jul 2024 — Mar 2026",
     desc: "Spearheaded frontend development of a Next.js B2B marketplace from zero to production, improving page-load performance by 35% through code splitting, image optimisation, and SSR tuning, resulting in a 25% uplift in user engagement within 90 days of launch. Designed a scalable component architecture using Redux Toolkit and Context API, reducing code duplication by 25% and enabling junior developers to ship new features with minimal guidance. Defined the platform-wide frontend technical roadmap and established UI/UX standards adopted across all product verticals, improving cross-team development consistency and velocity.",
     tags: [
       "React",
@@ -199,9 +200,9 @@ export const EXPERIENCE = [
     ],
   },
   {
-    company: "Enugu State Digital Tech Hub ",
+    company: "Enugu State Tech Hub",
     role: "Junior Frontend Developer · Contract",
-    date: "Sep 2022 — Jun 2023",
+    date: "Sep 2023 — Apr 2024",
     desc: "Delivered responsive web applications for enterprise clients at Enugu State Tech Hub. Collaborated with a cross-functional team of 8 to build full-stack e-governance applications using React, Node.js, Express, and PostgreSQL, reducing manual processing time for government staffs by 30%. Delivered the citizen-facing portal for enugustate.gov.ng, providing public access to 20+ MDA services with fully responsive, WCAG-compliant interfaces. Wrote comprehensive unit and integration tests using Jest and React Testing Library for public-facing financial workflows, reducing production bug rate by 45% over 4 months",
     tags: [
       "JavaScript",
@@ -211,6 +212,23 @@ export const EXPERIENCE = [
       "Cross Browser Compatibility",
       "Version Cntrol",
     ],
+  },
+];
+
+export const VOLUNTEERING = [
+  {
+    org: "Genesys Tech Hub",
+    role: "Frontend Development Mentor · Learnable 23, 24 & 25",
+    date: "Nov 2023 — Present",
+    desc: "Mentor aspiring frontend developers across three annual Learnable cohorts, providing technical support in HTML, CSS, JavaScript, and React. Run interactive sessions that break down abstract programming concepts for developers just starting out, building the confidence they need to navigate a career in tech.",
+    tags: ["Mentorship", "React", "JavaScript", "HTML & CSS"],
+  },
+  {
+    org: "Genesys Tech Hub",
+    role: "Learning Facilitator · Codeville Internship Programme",
+    date: "Aug 2023 — Sep 2023",
+    desc: "Introduced children aged 10 to 16 to the fundamentals of web development through project-based lessons in HTML, CSS, and JavaScript, with 90% of participants building their first working webpage.",
+    tags: ["Teaching", "Web Fundamentals", "Project-Based Learning"],
   },
 ];
 

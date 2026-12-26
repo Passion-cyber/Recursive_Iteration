@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Menu, X, Code2 } from "lucide-react";
 import { useLocation, Link } from "react-router-dom";
+import { HAS_GALLERY } from "../utils/gallery";
 
 const Navbar = () => {
   const [stk, setStk] = useState(false);
@@ -12,7 +13,7 @@ const Navbar = () => {
     window.addEventListener("scroll", fn, { passive: true });
     return () => window.removeEventListener("scroll", fn);
   }, []);
-  const links = ["About", "Projects", "Experience", "Skills", "Contact"];
+  const links = ["About", "Projects", "Experience", "Volunteering", ...(HAS_GALLERY ? ["Gallery"] : []), "Skills", "Contact"];
   const phoneNumber = "2349069405382";
   const message =
     "Hey Ibelachi, I'd like to connect regarding a frontend development opportunity.";
